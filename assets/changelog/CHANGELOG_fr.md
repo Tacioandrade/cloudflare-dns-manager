@@ -4,6 +4,10 @@ Projet sur GitHub : [https://github.com/Tacioandrade/cloudflare-update-dns/](htt
 
 Toutes les modifications notables de ce projet seront documentées dans ce fichier.
 
+## [2.2.0] - 2026-12-21
+### Modifié
+- Mise à jour de l’identité visuelle de l’application à la suite de la notification du Play Store.
+
 ## [2.1.1] - 2026-11-13
 ### Ajouté
 - Ajout de la prise en charge de l’allemand, de l’arabe, du hindi et du coréen dans l’interface, dans la sélection automatique et manuelle de la langue, dans les README et dans l’historique des versions affiché dans l’application.

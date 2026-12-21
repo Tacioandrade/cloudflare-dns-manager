@@ -8,8 +8,9 @@
 
 ## Nome do Projeto
 
-- O nome atual do projeto/aplicativo e **Cloudflare DNS Manager**.
-- Use **Cloudflare DNS Manager** para qualquer texto visivel ao usuario, documentacao nova, titulos de janela, atalhos, nomes de instalador, nomes de menu, nomes de pacote distribuivel e metadados publicos.
+- O nome atual do projeto/aplicativo e **CF DNS Manager**.
+- Use **CF DNS Manager** nos textos da interface, titulos de janela, nomes exibidos nos menus e documentacao.
+- A troca de nome deve ser apenas visual: preserve `ProductName`, `PRODUCT_NAME`, caminhos da aplicacao e dos dados, nomes de executaveis, artefatos, identificadores e configuracoes de instalacao existentes. Nao adicione migracao de dados para essa troca de nome.
 - O nome antigo **Cloudflare Update DNS** nao deve ser usado em novas telas, atalhos, documentacao, artefatos ou textos publicos.
 
 ## Compatibilidade de Identificadores Legados
@@ -57,4 +58,5 @@
 - Evite trocar identificadores de plataforma apenas para alinhar nomes cosmeticos.
 - Quando alterar textos ou nomes de aplicativo, verifique Linux, Windows, Android, Web manifest e configuracoes de macOS/iOS se forem relevantes.
 - Mantenha o `CHANGELOG.md` atualizado para mudancas de usuario, releases e ajustes de empacotamento.
+- Consolide todas as correcoes decorrentes da notificacao da Play Store em uma unica entrada sobre a alteracao da identidade visual, traduzida em todos os CHANGELOGs, sem listar cada modificacao separadamente.
 - Preserve o estilo atual do projeto: Flutter simples, dependencias enxutas e configuracoes por plataforma documentadas nos READMEs.

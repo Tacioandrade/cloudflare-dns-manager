@@ -1,7 +1,7 @@
 name: cloudflare_dns
 description: "Aplicativo Flutter multiplataforma para gerenciamento de registros DNS via Cloudflare API."
 publish_to: 'none'
-version: 2.1.1+30
+version: 2.2.0+31
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -30,8 +30,21 @@ flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
   image_path: "assets/icon.png"
+  image_path_ios: "assets/icon_opaque.png"
   remove_alpha_ios: true
   min_sdk_size: 21
+  web:
+    generate: true
+    image_path: "assets/icon_opaque.png"
+    background_color: "#21160F"
+    theme_color: "#F6821F"
+  windows:
+    generate: true
+    image_path: "assets/icon.png"
+    icon_size: 256
+  macos:
+    generate: true
+    image_path: "assets/icon.png"
 
 flutter:
   uses-material-design: true

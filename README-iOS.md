@@ -1,4 +1,4 @@
-# Cloudflare DNS Manager - iPhone e iPad
+# CF DNS Manager - iPhone e iPad
 
 Guia especifico para preparar, testar, assinar e gerar os artefatos iOS e iPadOS. Para funcionalidades comuns, configuracao do token e arquitetura geral, consulte o [README principal](README.md).
 
@@ -74,7 +74,7 @@ Antes do primeiro build assinado:
 5. Em **Signing & Capabilities**, habilite **Automatically manage signing**.
 6. Selecione a equipe Apple responsavel pelo aplicativo.
 7. Em **General**, confirme:
-   - Display Name: `Cloudflare DNS Manager`;
+   - Display Name: `CF DNS Manager`;
    - Bundle Identifier: `br.com.multiti.cloudflare_dns`;
    - Deployment Target: iOS 13.0 ou posterior;
    - destinos para iPhone e iPad.
@@ -107,9 +107,9 @@ Nao reutilize um numero de build que ja tenha sido enviado para o App Store Conn
 
 ## Icones do aplicativo
 
-O Android, Linux, Windows e a interface do app continuam usando `assets/icon.png` com transparencia. Para iOS, o gerador remove o canal alfa durante a criacao do catalogo, conforme `remove_alpha_ios: true` em `pubspec.yaml`.
+O Android, Linux, Windows, macOS e a interface do app usam `assets/icon.png` com transparencia. Para iOS e os icones Web, `assets/icon_opaque.png` contem a mesma identidade de servidores em camadas sobre fundo escuro. O iOS tambem usa `remove_alpha_ios: true` em `pubspec.yaml` para garantir um catalogo sem canal alfa.
 
-Depois de trocar `assets/icon.png`, regenere os icones e confirme que os PNGs iOS sao opacos:
+Depois de atualizar as duas imagens de origem, regenere os icones de Android, iOS, macOS, Windows e Web e confirme que os PNGs iOS sao opacos:
 
 ```bash
 dart run flutter_launcher_icons
@@ -202,7 +202,7 @@ open build/ios/archive/Runner.xcarchive
 
 No Organizer:
 
-1. Selecione o archive do Cloudflare DNS Manager.
+1. Selecione o archive do CF DNS Manager.
 2. Execute **Validate App**.
 3. Corrija qualquer erro antes de continuar.
 4. Selecione **Distribute App**.

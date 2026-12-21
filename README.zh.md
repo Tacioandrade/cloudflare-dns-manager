@@ -1,6 +1,6 @@
 [Português](README.md) | [English](README.en.md) | [Français](README.fr.md) | [Español](README.es.md) | [简体中文](README.zh.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md) | [한국어](README.ko.md)
 
-# Cloudflare DNS Manager
+# CF DNS Manager
 
 用于通过 Cloudflare API 管理 DNS 记录的 Flutter 应用程序。
 

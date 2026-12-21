@@ -1,4 +1,4 @@
-# Cloudflare DNS Manager - Android
+# CF DNS Manager - Android
 
 Guia especifico para testar e gerar os artefatos Android. Para funcionalidades comuns, configuracao do token e arquitetura geral, consulte o [README principal](README.md).
 

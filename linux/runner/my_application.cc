@@ -7,7 +7,9 @@
 
 #include "flutter/generated_plugin_registrant.h"
 
-static constexpr char kApplicationName[] = "Cloudflare DNS Manager";
+static constexpr char kApplicationName[] = "CF DNS Manager";
+// Preserve the process identity used by existing integrations.
+static constexpr char kProgramName[] = "Cloudflare DNS Manager";
 
 struct _MyApplication {
   GtkApplication parent_instance;
@@ -140,7 +142,7 @@ static void my_application_init(MyApplication* self) {}
 
 MyApplication* my_application_new() {
   g_set_application_name(kApplicationName);
-  g_set_prgname(kApplicationName);
+  g_set_prgname(kProgramName);
 
   return MY_APPLICATION(g_object_new(my_application_get_type(),
                                      "application-id", APPLICATION_ID, "flags",

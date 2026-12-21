@@ -11,7 +11,7 @@ evitar baixar ou construir contêineres que não sejam necessários para a taref
 ## Identidade visual e temas
 
 - Em novas implementações, mensagens de erro, alerta e informação devem usar
-  cores derivadas da identidade visual do Cloudflare DNS Manager, priorizando
+  cores derivadas da identidade visual do CF DNS Manager, priorizando
   `AppColors.primary`, `AppColors.error` e as superfícies definidas pelo tema.
 - No modo escuro, não usar diretamente cores padrão do Material que introduzam
   tons alheios à identidade visual, como o azul de `secondaryContainer`.

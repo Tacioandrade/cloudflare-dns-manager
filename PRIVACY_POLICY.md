@@ -1,6 +1,6 @@
 # Política de Privacidade / Privacy Policy
 
-Cloudflare DNS Manager
+CF DNS Manager
 
 - [Português](#português)
 - [English](#english)
@@ -13,15 +13,15 @@ Cloudflare DNS Manager
 
 ## Português
 
-# Política de Privacidade — Cloudflare DNS Manager
+# Política de Privacidade — CF DNS Manager
 
 **Última atualização: 27 de julho de 2026**
 
-O Cloudflare DNS Manager foi desenvolvido com foco em privacidade e segurança. Esta Política de Privacidade explica como as informações são tratadas durante o uso do aplicativo.
+O CF DNS Manager foi desenvolvido com foco em privacidade e segurança. Esta Política de Privacidade explica como as informações são tratadas durante o uso do aplicativo.
 
 ### 1. Coleta de dados
 
-O Cloudflare DNS Manager não coleta, monitora, vende ou compartilha dados pessoais dos usuários.
+O CF DNS Manager não coleta, monitora, vende ou compartilha dados pessoais dos usuários.
 
 O aplicativo não utiliza:
 
@@ -100,7 +100,7 @@ Apesar dessas medidas, nenhum sistema eletrônico é completamente imune a risco
 
 ### 9. Privacidade de crianças
 
-O Cloudflare DNS Manager não é direcionado especificamente a crianças e não coleta intencionalmente dados pessoais de crianças ou de outros usuários.
+O CF DNS Manager não é direcionado especificamente a crianças e não coleta intencionalmente dados pessoais de crianças ou de outros usuários.
 
 ### 10. Alterações desta política
 
@@ -116,15 +116,15 @@ https://github.com/Tacioandrade/cloudflare-update-dns/
 
 ## English
 
-# Privacy Policy — Cloudflare DNS Manager
+# Privacy Policy — CF DNS Manager
 
 **Last updated: July 27, 2026**
 
-Cloudflare DNS Manager was developed with privacy and security in mind. This Privacy Policy explains how information is handled while you use the application.
+CF DNS Manager was developed with privacy and security in mind. This Privacy Policy explains how information is handled while you use the application.
 
 ### 1. Data collection
 
-Cloudflare DNS Manager does not collect, monitor, sell, or share users' personal data.
+CF DNS Manager does not collect, monitor, sell, or share users' personal data.
 
 The application does not use:
 
@@ -203,7 +203,7 @@ Despite these measures, no electronic system is completely immune to risk. Users
 
 ### 9. Children's privacy
 
-Cloudflare DNS Manager is not specifically directed at children and does not intentionally collect personal data from children or other users.
+CF DNS Manager is not specifically directed at children and does not intentionally collect personal data from children or other users.
 
 ### 10. Changes to this policy
 
@@ -219,15 +219,15 @@ https://github.com/Tacioandrade/cloudflare-update-dns/
 
 ## Français
 
-# Politique de confidentialité — Cloudflare DNS Manager
+# Politique de confidentialité — CF DNS Manager
 
 **Dernière mise à jour : 27 juillet 2026**
 
-Cloudflare DNS Manager a été développé en accordant une attention particulière à la confidentialité et à la sécurité. La présente Politique de confidentialité explique comment les informations sont traitées lors de l'utilisation de l'application.
+CF DNS Manager a été développé en accordant une attention particulière à la confidentialité et à la sécurité. La présente Politique de confidentialité explique comment les informations sont traitées lors de l'utilisation de l'application.
 
 ### 1. Collecte de données
 
-Cloudflare DNS Manager ne collecte, ne surveille, ne vend ni ne partage les données personnelles des utilisateurs.
+CF DNS Manager ne collecte, ne surveille, ne vend ni ne partage les données personnelles des utilisateurs.
 
 L'application n'utilise pas :
 
@@ -306,7 +306,7 @@ Malgré ces mesures, aucun système électronique n'est totalement exempt de ris
 
 ### 9. Confidentialité des enfants
 
-Cloudflare DNS Manager ne s'adresse pas spécifiquement aux enfants et ne collecte intentionnellement aucune donnée personnelle concernant des enfants ou d'autres utilisateurs.
+CF DNS Manager ne s'adresse pas spécifiquement aux enfants et ne collecte intentionnellement aucune donnée personnelle concernant des enfants ou d'autres utilisateurs.
 
 ### 10. Modifications de cette politique
 
@@ -322,15 +322,15 @@ https://github.com/Tacioandrade/cloudflare-update-dns/
 
 ## Español
 
-# Política de Privacidad — Cloudflare DNS Manager
+# Política de Privacidad — CF DNS Manager
 
 **Última actualización: 27 de julio de 2026**
 
-Cloudflare DNS Manager fue desarrollado teniendo en cuenta la privacidad y la seguridad. Esta Política de Privacidad explica cómo se trata la información durante el uso de la aplicación.
+CF DNS Manager fue desarrollado teniendo en cuenta la privacidad y la seguridad. Esta Política de Privacidad explica cómo se trata la información durante el uso de la aplicación.
 
 ### 1. Recopilación de datos
 
-Cloudflare DNS Manager no recopila, supervisa, vende ni comparte datos personales de los usuarios.
+CF DNS Manager no recopila, supervisa, vende ni comparte datos personales de los usuarios.
 
 La aplicación no utiliza:
 
@@ -409,7 +409,7 @@ A pesar de estas medidas, ningún sistema electrónico es completamente inmune a
 
 ### 9. Privacidad infantil
 
-Cloudflare DNS Manager no está dirigido específicamente a menores y no recopila intencionadamente datos personales de menores ni de otros usuarios.
+CF DNS Manager no está dirigido específicamente a menores y no recopila intencionadamente datos personales de menores ni de otros usuarios.
 
 ### 10. Cambios en esta política
 
@@ -425,15 +425,15 @@ https://github.com/Tacioandrade/cloudflare-update-dns/
 
 ## 中文
 
-# 隐私政策 — Cloudflare DNS Manager
+# 隐私政策 — CF DNS Manager
 
 **最后更新：2026年7月27日**
 
-Cloudflare DNS Manager 在开发过程中重视隐私与安全。本隐私政策说明您在使用本应用程序时，相关信息将如何被处理。
+CF DNS Manager 在开发过程中重视隐私与安全。本隐私政策说明您在使用本应用程序时，相关信息将如何被处理。
 
 ### 1. 数据收集
 
-Cloudflare DNS Manager 不收集、监控、出售或共享用户的个人数据。
+CF DNS Manager 不收集、监控、出售或共享用户的个人数据。
 
 本应用程序不使用：
 
@@ -512,7 +512,7 @@ Cloudflare 可能会根据其自身的隐私政策处理连接过程中产生的
 
 ### 9. 儿童隐私
 
-Cloudflare DNS Manager 并非专门面向儿童，也不会故意收集儿童或其他用户的个人数据。
+CF DNS Manager 并非专门面向儿童，也不会故意收集儿童或其他用户的个人数据。
 
 ### 10. 本政策的变更
 
@@ -528,15 +528,15 @@ https://github.com/Tacioandrade/cloudflare-update-dns/
 
 ## 日本語
 
-# プライバシーポリシー — Cloudflare DNS Manager
+# プライバシーポリシー — CF DNS Manager
 
 **最終更新日：2026年7月27日**
 
-Cloudflare DNS Manager は、プライバシーとセキュリティを重視して開発されています。本プライバシーポリシーでは、本アプリケーションの利用中に情報がどのように取り扱われるかを説明します。
+CF DNS Manager は、プライバシーとセキュリティを重視して開発されています。本プライバシーポリシーでは、本アプリケーションの利用中に情報がどのように取り扱われるかを説明します。
 
 ### 1. データの収集
 
-Cloudflare DNS Manager は、ユーザーの個人データを収集、監視、販売、または共有しません。
+CF DNS Manager は、ユーザーの個人データを収集、監視、販売、または共有しません。
 
 本アプリケーションは、以下のものを使用しません。
 
@@ -615,7 +615,7 @@ Cloudflare は、独自のプライバシーポリシーに従い、IP アドレ
 
 ### 9. 子どものプライバシー
 
-Cloudflare DNS Manager は特に子どもを対象としたものではなく、子どもまたはその他のユーザーの個人データを意図的に収集することはありません。
+CF DNS Manager は特に子どもを対象としたものではなく、子どもまたはその他のユーザーの個人データを意図的に収集することはありません。
 
 ### 10. 本ポリシーの変更
 

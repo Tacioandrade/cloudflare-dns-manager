@@ -1,4 +1,4 @@
-# Cloudflare DNS Manager - Windows
+# CF DNS Manager - Windows
 
 Guia especifico para compilar, testar e executar a versao Windows. Para funcionalidades comuns, configuracao do token e arquitetura geral, consulte o [README principal](README.md).
 

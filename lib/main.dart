@@ -41,7 +41,7 @@ class CloudflareDnsApp extends StatelessWidget {
         builder: (context, locale, _) {
           return MaterialApp(
             debugShowCheckedModeBanner: false,
-            title: 'Cloudflare DNS Manager',
+            title: 'CF DNS Manager',
             locale: locale,
             localeResolutionCallback: (deviceLocale, supportedLocales) {
               if (deviceLocale != null) {

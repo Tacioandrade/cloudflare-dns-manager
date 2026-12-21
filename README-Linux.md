@@ -1,4 +1,4 @@
-# Cloudflare DNS Manager - Linux
+# CF DNS Manager - Linux
 
 Guia especifico para compilar, testar e executar a versao Linux. Para funcionalidades comuns, configuracao do token e arquitetura geral, consulte o [README principal](README.md).
 

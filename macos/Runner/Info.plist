@@ -13,7 +13,9 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Cloudflare DNS Manager</string>
+	<string>CF DNS Manager</string>
+	<key>CFBundleDisplayName</key>
+	<string>CF DNS Manager</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

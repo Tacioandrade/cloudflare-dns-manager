@@ -90,7 +90,7 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "MultiTI Consultoria e Solucoes em Tecnologia" "\0"
-            VALUE "FileDescription", "Cloudflare DNS Manager" "\0"
+            VALUE "FileDescription", "CF DNS Manager" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "cloudflare_dns" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 MultiTI. All rights reserved." "\0"

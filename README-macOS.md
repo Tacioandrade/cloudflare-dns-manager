@@ -1,4 +1,4 @@
-# Cloudflare DNS Manager - macOS
+# CF DNS Manager - macOS
 
 Guia para compilar e testar a versão macOS em um Mac. A compilação exige macOS, Xcode e CocoaPods.
 

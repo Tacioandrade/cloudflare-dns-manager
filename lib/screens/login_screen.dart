@@ -53,7 +53,9 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 
   Future<void> _authenticate() async {
-    if (!_supportsBiometricAuth || _authenticationInProgress || !mounted) return;
+    if (!_supportsBiometricAuth || _authenticationInProgress || !mounted) {
+      return;
+    }
     final localizedReason = context.l10n.text('biometricReason');
     setState(() => _authenticationInProgress = true);
     try {
@@ -139,7 +141,15 @@ class _LoginScreenState extends State<LoginScreen> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Image.asset('assets/icon.png', width: 100, height: 100),
-              const SizedBox(height: 24),
+              const SizedBox(height: 12),
+              Text(
+                context.l10n.text('unofficialClient'),
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
+              ),
+              const SizedBox(height: 20),
               Text(
                 context.l10n.text('appName'),
                 style:
@@ -153,8 +163,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   width: double.infinity,
                   height: 50,
                   child: ElevatedButton(
-                    onPressed:
-                        _authenticationInProgress ? null : _authenticate,
+                    onPressed: _authenticationInProgress ? null : _authenticate,
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.primary,
                       foregroundColor: Colors.white,
